@@ -92,7 +92,8 @@ const GalleryHeader = () => {
                     {siderCollapsed ? <DoubleRightOutlined /> : <DoubleLeftOutlined />}
                 </Button>
                 <Button 
-                    size={"middle"} 
+                    size={"middle"}
+                    className="selectedImagesActionButton"
                     onClick={() => {
                         if (imagesUrlsLists.length > 0 && selectedImages.length === imagesUrlsLists.length) {
                             setSelectedImages([]);
