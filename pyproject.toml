@@ -1,14 +1,15 @@
 [project]
-name = "ComfyUI-Gallery"
+name = "ComfyUI-RTGallery"
 description = "Real-time Gallery for ComfyUI with image metadata inspection. Support for images and video."
 version = "2.7.1"
 license = {file = "LICENSE"} 
 
 [project.urls]
-Repository = "https://github.com/PanicTitan/ComfyUI-Gallery"
+Repository = "https://github.com/huchukato/ComfyUI-Gallery"
 #  Used by Comfy Registry https://comfyregistry.org
 
 [tool.comfy]
-PublisherId = "panic-titan"
-DisplayName = "ComfyUI-Gallery"
-Icon = "https://raw.githubusercontent.com/PanicTitan/ComfyUI-Gallery/refs/heads/main/logo.png"
+PublisherId = "huchukato"
+DisplayName = "ComfyUI-RTGallery"
+Icon = "https://raw.githubusercontent.com/huchukato/ComfyUI-Gallery/main/icon.png"
+Banner = "https://raw.githubusercontent.com/huchukato/ComfyUI-Gallery/main/banner.png"
