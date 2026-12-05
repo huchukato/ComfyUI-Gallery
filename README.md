@@ -1,4 +1,5 @@
 # ComfyUI Gallery
+[![Join the ForgeHub Discord](https://discord.com/api/guilds/1578889783093231737/widget.png?style=banner2)](https://discord.gg/kFJ26Hvazm)
 
 **Effortlessly Browse Your ComfyUI Image Outputs!**
 
