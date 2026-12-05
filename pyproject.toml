@@ -5,7 +5,7 @@ version = "2.7.1"
 license = {file = "LICENSE"} 
 
 [project.urls]
-Repository = "https://github.com/huchukato/ComfyUI-Gallery"
+Repository = "https://github.com/huchukato/ComfyUI-GalleryPro"
 #  Used by Comfy Registry https://comfyregistry.org
 
 [tool.comfy]
