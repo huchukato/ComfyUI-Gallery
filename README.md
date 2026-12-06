@@ -1,5 +1,5 @@
 # ComfyUI Gallery
-[![Join the ForgeHub Discord](https://discord.com/api/guilds/1578889783093231737/widget.png?style=banner2)](https://discord.gg/kFJ26Hvazm)
+[![Discord](https://img.shields.io/discord/1578889783093231737?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/kFJ26Hvazm) <a href="https://ko-fi.com/S6S21U9QDE"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="28" alt="ko-fi"></a>
 
 **Effortlessly Browse Your ComfyUI Image Outputs!**
 
